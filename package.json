@@ -1,0 +1,26 @@
+{
+  "name": "qa-showcase",
+  "version": "1.0.0",
+  "description": "Comprehensive Cypress E2E test suite with CI pipeline and artifact capture",
+  "author": "Leonardo Lunardelli",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leolunardelli/qa-showcase.git"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "test": "cypress run",
+    "test:report": "cypress run --reporter mochawesome --reporter-options reportDir=reports,overwrite=false,html=true,json=true"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "cypress-axe": "^1.5.0",
+    "axe-core": "^4.10.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0"
+  }
+}

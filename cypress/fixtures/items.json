@@ -1,0 +1,14 @@
+{
+  "newItem": {
+    "name": "Test Item",
+    "description": "A test item created by Cypress automation",
+    "category": "Electronics",
+    "amount": "49.99"
+  },
+  "existingItem": {
+    "name": "Existing Item",
+    "description": "This item already exists in the database",
+    "category": "Books",
+    "amount": "19.99"
+  }
+}
