@@ -16,7 +16,7 @@
     "test:report": "cypress run --reporter mochawesome --reporter-options reportDir=reports,overwrite=false,html=true,json=true"
   },
   "devDependencies": {
-    "cypress": "^13.17.0",
+    "cypress": "^15.13.1",
     "cypress-axe": "^1.5.0",
     "axe-core": "^4.10.0",
     "mochawesome": "^7.1.3",
